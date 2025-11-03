@@ -1,0 +1,17 @@
+requests
+beautifulsoup4
+lxml
+selenium
+webdriver-manager
+pandas
+numpy
+scikit-learn
+tensorflow==2.15.0
+torch
+spacy
+PyYAML
+sqlite3
+h5py
+pickle5
+langchain
+flask
